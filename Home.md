@@ -1,8 +1,7 @@
 Welcome to the FaraRotation wiki!
 
 Contents:
-
-* [What is this project about.](100 About)
+- What is this project about.
 - [Hardware and Hardware compatibility](200)
 - [Features](300)
 - [Settings (FaraRotation_Settings.h)](400)
