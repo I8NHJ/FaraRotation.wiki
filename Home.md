@@ -7,4 +7,4 @@ Contents:
 - [Files description](400---Files-Description)
 - [Settings (FaraRotation_Settings.h)](500---Settings-(FaraRotation_Settings.h))
 - [Pins (FaraRotation_Pins.h)](600---Pins-(FaraRotation_pins.h))
-- [Nextion Screenshots](700)
+- [Nextion Screenshots](700---Nextion-Screenshots)
