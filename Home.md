@@ -4,7 +4,7 @@ Contents:
 - [What is this project about.](100---About)
 - [Hardware, Libraries, and compatibility](200---Hardware,-Libraries,-and-compatibility)
 - [Features](300)
-- [Files description](400---Files-description)
+- [Files description](400---Files-Description)
 - [Settings (FaraRotation_Settings.h)](500)
 - [Pins (FaraRotation_Pins.h)](600---Pins FaraRotation_pins.h)
 - [Nextion Screenshots](700)
