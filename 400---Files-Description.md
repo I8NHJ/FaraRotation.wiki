@@ -14,3 +14,9 @@ To improve maintainability and readability, the code has been split into several
 
 ### Settings, features, and definitions
 **FaraRotation_Settings.h** &nbsp;&nbsp;&nbsp;&nbsp;Features and major settings are defined here.<br>**FaraRotation_Pins.h** &nbsp;&nbsp;&nbsp;&nbsp;Pins definition for the different functions.<br>**FaraRotation_Enums.h** &nbsp;&nbsp;&nbsp;&nbsp;Enumerators definition for the internal functions.<br>**FaraRotation_Commands.h** &nbsp;&nbsp;&nbsp;&nbsp;Definition of the commands sent by the Nextion serial interface.
+
+***
+
+### NEXTION files.
+**FaraRotation.HMI**&nbsp;&nbsp;&nbsp;&nbsp;The source file of the Nextion GUI. (Nextion Editor 1.65.1 https://nextion.tech/nextion-editor/)
+**FaraRotation.tft**&nbsp;&nbsp;&nbsp;&nbsp;The compiled file valid for the NX8048P050-011R or NX8048P050-011C.
