@@ -17,6 +17,6 @@ To improve maintainability and readability, the code has been split into several
 
 ***
 
-### NEXTION files.
+### NEXTION files
 **FaraRotation.HMI**&nbsp;&nbsp;&nbsp;&nbsp;The source file of the Nextion GUI. (Nextion Editor 1.65.1 https://nextion.tech/nextion-editor/)
 **FaraRotation.tft**&nbsp;&nbsp;&nbsp;&nbsp;The compiled file valid for the NX8048P050-011R or NX8048P050-011C.
