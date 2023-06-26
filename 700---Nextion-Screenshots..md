@@ -1,7 +1,7 @@
-# MAIN PAGE
+## MAIN PAGE
 ![MAIN](https://github.com/I8NHJ/FaraRotation/assets/24840495/9835d113-e0be-4031-a415-28b65c040c4f)
 
-# MAIN PAGE WITH PTT ENABLED
+#### MAIN PAGE WITH PTT ENABLED
 ![MAIN_PTTRX](https://github.com/I8NHJ/FaraRotation/assets/24840495/acf70bff-1404-4a18-9f5a-f225148ef0cd)
 
 # MOON INFO PAGE
