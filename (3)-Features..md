@@ -25,13 +25,12 @@ Tap on FARADAY and the TX antenna will rotate to those degrees.<br>
 Once the TARGET GRID has been entered, Moon info for both locations can be seen from the INFO page:<br>
 ![info](https://github.com/I8NHJ/FaraRotation/assets/24840495/6494fc3d-fab7-4168-a6c8-275cfb0dc487)<br>
 ![MOON_INFO_SM](https://github.com/I8NHJ/FaraRotation/assets/24840495/60302921-fb9f-4134-9dac-bff4f61ddf98)<br>
-
+<br>
 ### Link TX and RX
 This function is activated by pushing the LINKED button.<br>
-The TX antenna will rotate to the RX antenna angle and any further movement of the RX antenna will be followed by the TX antenna.<br>
-The two antennas are synchronized.<br>
+The TX antenna will rotate to the RX antenna angle and any further movement of the RX antenna will be followed by the TX antenna. The two antennas are synchronized.<br>
 ![Linked](https://github.com/I8NHJ/FaraRotation/assets/24840495/a4845e4c-698f-412b-9575-97e2fa42c872)<br>
-
+<br>
 ### Ptt link
 And now, for the real fun.<br> 
 ![ptt](https://github.com/I8NHJ/FaraRotation/assets/24840495/29f094f2-117e-4a07-b23f-45b8abf7c3e8)<br>
@@ -43,7 +42,7 @@ Switching into transmitting:<br>
 3) Both antennas will rotate to compensate for the presumed Faraday rotation.<br>
 Switching back to receiving:<br>
 4) Both antennas will rotate back to the previous position.<br>
-
+<br>
 ### Config and Calibration
 The Config page is accessible through the CONFIG button.<br>
 ![conf](https://github.com/I8NHJ/FaraRotation/assets/24840495/1b763740-e83c-4cab-b539-247774959616)<br>
