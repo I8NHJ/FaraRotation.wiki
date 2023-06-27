@@ -34,18 +34,18 @@ The TX antenna will rotate to the RX antenna angle and any further movement of t
 ### Ptt link
 And now, for the real fun.<br> 
 ![ptt](https://github.com/I8NHJ/FaraRotation/assets/24840495/29f094f2-117e-4a07-b23f-45b8abf7c3e8)<br>
-Once this function is activated:
-1) the TX antenna will immediately rotate to the RX antenna angle.<br>
-While receiving:<br>
-2) the TX antenna will follow any RX antenna movement.<br>
-Switching into transmitting:<br>
-3) Both antennas will rotate to compensate for the presumed Faraday rotation.<br>
-Switching back to receiving:<br>
-4) Both antennas will rotate back to the previous position.<br>
+Once this function is activated
+1: the TX antenna will immediately rotate to the RX antenna angle.<br>
+While receiving<br>
+2: the TX antenna will follow any RX antenna movement.<br>
+Switching into transmitting<br>
+3: Both antennas will rotate to compensate for the presumed Faraday rotation.<br>
+Switching back to receiving<br>
+4: Both antennas will rotate back to the previous position.<br>
 <br>
 ### Config and Calibration
 The Config page is accessible through the CONFIG button.<br>
-![conf](https://github.com/I8NHJ/FaraRotation/assets/24840495/1b763740-e83c-4cab-b539-247774959616)<br>
+![conf](https://github.com/I8NHJ/FaraRotation/assets/24840495/52ca27f0-1e68-4b7d-b099-9f5719485202)<br>
 This page allows you to update your callsign and your grid, calibrate the potentiometers (full CW and full CCW), and see what features have been activated in the code.<br>
 ![CONFIG_SM](https://github.com/I8NHJ/FaraRotation/assets/24840495/ddd51791-4499-4746-96e7-19e15ff0a0e6)<br>
 
