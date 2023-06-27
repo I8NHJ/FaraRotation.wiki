@@ -43,3 +43,10 @@ Switching into transmitting:<br>
 3) Both antennas will rotate to compensate for the presumed Faraday rotation.<br>
 Switching back to receiving:<br>
 4) Both antennas will rotate back to the previous position.<br>
+
+### Config and Calibration
+The Config page is accessible through the CONFIG button.<br>
+![conf](https://github.com/I8NHJ/FaraRotation/assets/24840495/1b763740-e83c-4cab-b539-247774959616)<br>
+This page allows you to update your callsign and your grid, calibrate the potentiometers (full CW and full CCW), and see what features have been activated in the code.<br>
+![CONFIG_SM](https://github.com/I8NHJ/FaraRotation/assets/24840495/ddd51791-4499-4746-96e7-19e15ff0a0e6)<br>
+
